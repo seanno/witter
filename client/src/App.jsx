@@ -5,12 +5,14 @@ import Ferries from "./Ferries.jsx";
 import Weather from "./Weather.jsx";
 import Tides from "./Tides.jsx";
 import Water from "./Water.jsx";
+import Links from "./Links.jsx";
 
 const cards = [
   { id: "ferries", Component: Ferries },
   { id: "weather", Component: Weather },
   { id: "tides", Component: Tides },
   { id: "water", Component: Water },
+  { id: "links", Component: Links },
 ];
 
 export default function App() {

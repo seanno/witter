@@ -136,6 +136,7 @@ public class Server implements Closeable
 
 	private final static String TOKEN_TODAY = "{YYYYMMDD-TODAY}";
 	private final static String TOKEN_2DAYS = "{YYYYMMDD-2DAYS}";
+	private final static String TOKEN_TEMPEST = "{ENV_TEMPEST_TOKEN}";
 	
 	private String subProxyTokens(String input) {
 
@@ -152,6 +153,10 @@ public class Server implements Closeable
 			output = output.replace(TOKEN_2DAYS, zdtNow.plusDays(2).format(dtf));
 		}
 
+		if (output.indexOf(TOKEN_TEMPEST) != -1) {
+			output = output.replace(TOKEN_TEMPEST, System.getenv("TEMPEST_TOKEN"));
+		}
+		
 		return(output);
 	}
 
