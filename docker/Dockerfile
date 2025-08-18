@@ -7,8 +7,8 @@ FROM eclipse-temurin:21
 
 RUN mkdir /opt/witter
 COPY server/target/witter-1.0-SNAPSHOT.jar /opt/witter
-COPY docker/config-docker.json /opt/explain
-COPY docker/logging-docker.json /opt/explain
+COPY docker/config-docker.json /opt/witter
+COPY docker/logging-docker.json /opt/witter
 
 EXPOSE 80
 
