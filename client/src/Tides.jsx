@@ -210,6 +210,7 @@ export default function Tides() {
 
   return (
     <div className="w-full max-w-sm">
+      <h2 className="text-lg font-semibold text-gray-800 mb-3">Tides</h2>
       <div 
         className="bg-white rounded-lg shadow-sm border p-4 cursor-pointer hover:shadow-md transition-shadow"
         onClick={handleCardClick}

@@ -1,7 +1,7 @@
 {
   "ProxyUrls": {
 	"f": "https://www.wsdot.com/ferries/vesselwatch/Terminals.ashx",
-	"w": "https://swd.weatherflow.com/swd/rest/better_forecast?station_id=23799&token=ce13c69a-083b-4b46-9e21-149dea6e85cb",
+	"w": "https://swd.weatherflow.com/swd/rest/better_forecast?station_id=23799&token={ENV_TEMPEST_TOKEN}",
 	"t": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&begin_date={YYYYMMDD-TODAY}&end_date={YYYYMMDD-2DAYS}&datum=MLLW&station=9447856&time_zone=lst_ldt&units=english&interval=hilo&format=json&application=web_services"
   },
 

@@ -51,6 +51,7 @@ export default function Weather() {
 
   return (
     <div className="text-sm space-y-4 cursor-pointer" onClick={handleCardClick}>
+      <h2 className="text-lg font-semibold text-gray-800 mb-3">Weather</h2>
       {/* Current Weather */}
       <div className="flex items-center justify-between bg-blue-50 p-3 rounded-lg">
         <div className="flex items-center space-x-3">

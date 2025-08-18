@@ -104,6 +104,7 @@ export default function Ferries() {
 
   return (
     <div className="text-sm space-y-4">
+      <h2 className="text-lg font-semibold text-gray-800 mb-3">Ferries</h2>
       <div className="bg-white rounded-lg shadow-sm border p-4">
         { renderLinks() }
         
